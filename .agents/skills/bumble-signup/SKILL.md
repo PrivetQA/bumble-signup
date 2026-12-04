@@ -13,7 +13,9 @@ compatibility: Any agent with the device-hand skill.
 
 This skill is the registration and the profile. Speak the user's language. It starts on **Create an account** and ends when the People tab is on screen.
 
-The screens and the rules are `registration.md` next to this file. Follow that file in order. `scripts/prepare.py` prints one account's random plan and does not touch a device. Run it once when the profile screens start, and keep that plan. Do not reuse another account's name, birthday, height, chips, or sentences.
+The screens and the rules are `registration.md` next to this file. Follow that file in order. `scripts/prepare.py` prints one account's random plan and does not touch a device. Run it once when the profile screens start, and keep that plan. Do not reuse another account's name, birthday, height, chips, or sentences. The random fields are the rule. Two accounts are not meant to match.
+
+`scripts/buy_number.py` buys one SMSPool line when Bumble asks for a phone. The SMS costs less than 20 cents. If the API key is not already kept for this project, ask the person for it. Do not print the key or the number. The photo library is asked for before the device is created.
 
 Taps, the keyboard, and leaving the app follow the device-hand skill. Bumble is an attended app: open it by tapping its icon. On a virtual Pixel, send half of the picked screen pixel.
 

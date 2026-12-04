@@ -14,7 +14,7 @@ Tap **Create an account**. Leave **I have an account** untouched.
 
 ## Phone
 
-The number is the line already bought for this preparation. Once that line is bought, preparation does not buy a second country.
+Buy one line from SMSPool when Bumble asks for a number. `scripts/buy_number.py` next to this file does that. The SMS costs less than 20 cents, from a cheap country of the kind Latvia was. If the SMSPool API key is not already kept for this project, ask the person for it and do not buy until they give it. Do not print the key. Once that line is bought, do not buy a second country.
 
 Type the national digits on the on-screen keyboard. Tap the page **Continue**, then the verify-number dialog **Continue**, and only then wait for the code.
 
@@ -72,7 +72,7 @@ When one screen offers several prompts, add a random count from 1 to 3. The word
 
 ## Photos
 
-Before Bumble is opened, download every picture from the next unused numbered «фотки» folder. One folder is one woman. A folder with fewer than four pictures is skipped. The next numbered folder that has at least four is the one that is used. Upload as many as Bumble accepts, up to six when the folder has that many.
+The photo library was asked for before the device was created. Download every picture from the next unused numbered «фотки» folder in that library. One folder is one woman. A folder with fewer than four pictures is skipped. The next numbered folder that has at least four is the one that is used. Upload as many as Bumble accepts, up to six when the folder has that many.
 
 Each picture is cropped before upload. The frame has to differ from the frame that opened. One finger does not change it. Both fingers down in the first message, then a short spread, does not change it. The spread that changes it puts one finger down, then the second, waits, moves the fingers apart over about a second, holds, lifts the second finger, then the first. The fingers spread around the face, so the face stays visible and comes closer. They stop about a fifth short of a spread that fills the frame with the figure. Upload stays untouched while the frame still matches the opening.
 
@@ -86,15 +86,15 @@ The forward arrow on the photo grid is pressed when at least four photos are on 
 
 ## Verification offer
 
-A sheet **Let's get verified** is closed with its X. Preparation does not start ID verification or photo verification from that sheet.
+A sheet **Let's get verified** that has a close control is optional. Close it with the X and continue. Preparation does not start ID verification or photo verification from that sheet.
 
 ## Pose check
 
-A screen that asks for a live photo of the person stops the preparation. The virtual camera stays unused.
+A screen that asks for a live photo, or asks the person to stand in a pose, is mandatory verification. Stop there. The virtual camera stays unused. A sheet that can be closed with X is the offer above, and preparation continues after closing it.
 
 ## First visit
 
-When the People tab is on screen, the first visit starts at once. The clock does not hold it. It looks through 15 to 20 profiles, dislikes in the majority, likes about 15 to 40 percent, likes not on a fixed step. Then it looks at the **Liked You** icon. A red badge means someone liked the account. When the badge is missing, close Bumble, open it again, and check the icon and the **Liked You** tab. When nobody is there, tell the person, close Bumble, and stop the day. Later visits stay inside 10:00–22:00 on the device clock.
+When the People tab is on screen, the first visit starts at once. The clock does not hold it. It looks through 15 to 20 profiles, dislikes in the majority, likes about 15 to 40 percent, likes not on a fixed step. `warm.py` in the bumble-warm skill then checks the **Liked You** icon. A red badge means someone liked the account. When the badge is missing, that script closes Bumble, opens it again, and checks the icon and the **Liked You** tab. When nobody is there, it stops. Tell the person that there are no likes, and stop the day. Later visits stay inside 10:00–22:00 on the device clock.
 
 The Bumble icon on the home screen is the yellow glyph. A tap in the empty part of that cell does not open the app.
 
